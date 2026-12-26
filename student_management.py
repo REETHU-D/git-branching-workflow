@@ -9,6 +9,7 @@ def view_student():
     if len(students)==0:
         print("no students found")
     else:
+        print("Total students:",len(students))
         for student in students:
             print(student)
 def search_student():
