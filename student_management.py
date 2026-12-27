@@ -3,7 +3,7 @@ def add_student():
     name= input("Enter student name:")
     student = {"id":len(students)+1,"name":name}
     students.append(student)
-    print(" new student registered successfully!")
+    print(" new student registered successfully from feature !")
     #print(students)
 def view_student():
     if len(students)==0:
