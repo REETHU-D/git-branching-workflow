@@ -3,7 +3,9 @@ def add_student():
     name= input("Enter student name:")
     student = {"id":len(students)+1,"name":name}
     students.append(student)
-    print(" new student added successfully from the master!")
+
+    print(" student added successfully ")
+
     #print(students)
 def view_student():
     if len(students)==0:
